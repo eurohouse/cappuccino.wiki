@@ -1,6 +1,17 @@
-## La Belle Époque
+## Eurohouse Wallpaper Collection
+
+### Table of Contents
+
+* Dutch East India Company
+* Meiji Restoration in Japan
+* Café Society Le Beau Monde
+* Le Coup d'État du 18 Brumaire
+
+### Composition
 
 Many famous historical events were photographed in black and white in order to convey the atmosphere of past events and make them look glamorous and fashionable when the European aristocracy and beau monde were the part of it. The first series consists of various periods of European history, describing the process of conquering the lands overseas by European colonial empires in pictures.
+
+### Dutch East India Company
 
 ![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.09.png?raw=true)
 
@@ -15,3 +26,15 @@ The next image in these series depicting the events of Belle Époque (1871-1914)
 Then the series continue with the gravure of the city plan of Paris in 1705, then showing us the 17th century map of the Old World, leading us to the European colonialism era, Dutch East India Company, showing the historical photography of Bali island during the Colonial period, and eventually the conquering of the New World by Christopher Columbus and his expeditions, including 3 sea ships: Niña, Pinta and Santa Maria, meeting aboriginals on a new continent, then the events like Boston Tea Party which led to the American Revolutionary War against the British Empire, which was also depicted in these series, including the burning of White House by the British imperial forces.
 
 ![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.15.png?raw=true)
+
+### Meiji Restoration in Japan
+
+![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.001.11.png?raw=true)
+
+### Café Society Le Beau Monde
+
+![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.002.09.png?raw=true)
+
+### Le Coup d'État du 18 Brumaire
+
+![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.003.15.png?raw=true)
