@@ -1,5 +1,7 @@
 ## Eurohouse Wallpaper Collection
 
+![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.11.png?raw=true)
+
 ### Table of Contents
 
 * Dutch East India Company
@@ -8,6 +10,8 @@
 * Le Coup d'État du 18 Brumaire
 
 ### Composition
+
+![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.003.17.png?raw=true)
 
 Many famous historical events were photographed in black and white in order to convey the atmosphere of past events and make them look glamorous and fashionable when the European aristocracy and beau monde were the part of it. The first series consists of various periods of European history, describing the process of conquering the lands overseas by European colonial empires in pictures.
 
