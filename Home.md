@@ -1,8 +1,10 @@
-## Eurohouse Wallpaper Collection
+# Eurohouse Wallpaper Collection
+
+A premium quality, aesthetic wallpapers for every moment of your life.
 
 ![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.collage.png?raw=true)
 
-### Composition
+## Ode to Imperialism
 
 Many famous historical events were photographed in black and white in order to convey the atmosphere of past events and make them look glamorous and fashionable when the European aristocracy and beau monde were the part of it. The first series consists of various periods of European history, describing the process of conquering the lands overseas by European colonial empires in pictures.
 
